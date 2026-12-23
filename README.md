@@ -2,6 +2,8 @@
 
 A fork of [goodside/pelican-20k](https://github.com/goodside/pelican-20k) by Riley Goodside (MIT). The pelican and the bicycle are gone. There is a horse now.
 
+> **Flashing lights:** the film has very fast cuts, especially from about 41 to 49 seconds.
+
 The engine, music, scenery, art styles, black hole and packing tools are the original's. What changed, made by Claude at the user's request:
 
 - **The horse** (`horse()` in `sh/common.glsl`): a bay with a blaze, mane, tail, scarf and, eventually, sunglasses. Still a formula, no 3D model.
@@ -36,6 +38,7 @@ The original's author estimates 15 minutes for a full render on an M1 Pro.
 sudo apt install g++ nasm python3 libgl-dev libx11-dev
 cd src
 g++ -O3 -march=native -ffast-math -fno-math-errno cm.cpp -o cm -pthread
+chmod +x *.sh
 ./all.sh 0 1
 ```
 
