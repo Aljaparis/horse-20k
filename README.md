@@ -3,6 +3,9 @@
 A fork of [goodside/pelican-20k](https://github.com/goodside/pelican-20k) by Riley Goodside (MIT). The pelican and the bicycle are gone. There is a horse now.
 
 > **Flashing lights:** the film has very fast cuts, especially from about 41 to 49 seconds.
+> 
+https://github.com/user-attachments/assets/2122fd97-8cab-4ac4-b885-f7f74237c9e4
+
 
 The engine, music, scenery, art styles, black hole and packing tools are the original's. What changed, made by Claude at the user's request:
 
