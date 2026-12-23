@@ -7,7 +7,7 @@ A fork of [goodside/pelican-20k](https://github.com/goodside/pelican-20k) by Ril
 https://github.com/user-attachments/assets/2122fd97-8cab-4ac4-b885-f7f74237c9e4
 
 
-The engine, music, scenery, art styles, black hole and packing tools are the original's. What changed, made by Claude at the user's request:
+The engine, music, scenery, art styles, black hole and packing tools are the original's. What changed, directed by me and coded with Claude:
 
 - **The horse** (`horse()` in `sh/common.glsl`): a bay with a blaze, mane, tail, scarf and, eventually, sunglasses. Still a formula, no 3D model.
 - **The gallop** (`src/tl.glsl`): a transverse gallop, one stride per beat, solved with two-bone inverse kinematics. Hooves on the ground move at road speed, so they don't slide.
